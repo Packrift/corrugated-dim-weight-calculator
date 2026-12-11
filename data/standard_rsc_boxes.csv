@@ -1,0 +1,31 @@
+sku_size,length_in,width_in,height_in,cubic_in,dim_weight_139_lb,dim_weight_166_lb,recommended_ect,max_gross_weight_lb,typical_use
+6x6x6,6,6,6,216,2,2,32 ECT,65,Small bottles and retail hardware
+8x6x4,8,6,4,192,2,2,32 ECT,65,Cosmetics and small electronics
+8x8x8,8,8,8,512,4,4,32 ECT,65,Standard cube ecommerce parcel
+9x6x4,9,6,4,216,2,2,32 ECT,65,Supplement bottles and accessories
+10x8x6,10,8,6,480,4,3,32 ECT,65,Apparel and mid-size DTC orders
+10x10x10,10,10,10,1000,8,7,32 ECT,65,General fulfillment cube
+12x9x4,12,9,4,432,4,3,32 ECT,65,Literature and flat apparel
+12x9x6,12,9,6,648,5,4,32 ECT,65,Multi-item ecommerce kits
+12x10x8,12,10,8,960,7,6,32 ECT,65,Footwear and small appliances
+12x12x6,12,12,6,864,7,6,32 ECT,65,Bakery trays and flat goods
+12x12x12,12,12,12,1728,13,11,32 ECT,65,1 cubic foot standard shipper
+14x10x6,14,10,6,840,7,6,32 ECT,65,Garments and boxed electronics
+14x12x8,14,12,8,1344,10,9,32 ECT,65,Multi-unit wholesale packs
+14x14x14,14,14,14,2744,20,17,32 ECT,65,Bulky lightweight retail goods
+16x12x8,16,12,8,1536,12,10,32 ECT,65,Industrial parts and home goods
+16x12x12,16,12,12,2304,17,14,44 ECT,95,Dense canned or bottled goods
+16x16x16,16,16,16,4096,30,25,44 ECT,95,Medium moving and heavy master carton
+18x12x12,18,12,12,2592,19,16,44 ECT,95,Heavy warehouse master case
+18x14x10,18,14,10,2520,19,16,32 ECT,65,Soft goods and fulfillment bundles
+18x18x16,18,18,16,5184,38,32,44 ECT,95,Large moving and bulk master case
+18x18x18,18,18,18,5832,42,36,44 ECT,95,Heavy-duty industrial cube
+20x14x12,20,14,12,3360,25,21,44 ECT,95,Auto parts and equipment cases
+20x16x12,20,16,12,3840,28,24,44 ECT,95,Master case for retail replenishment
+20x20x20,20,20,20,8000,58,49,48 ECT,120,Double-wall heavy freight carton
+22x16x14,22,16,14,4928,36,30,44 ECT,95,Large equipment and multi-pack shipping
+24x16x12,24,16,12,4608,34,28,44 ECT,95,Long hardware and industrial kits
+24x18x12,24,18,12,5184,38,32,44 ECT,95,Apparel master carton
+24x18x18,24,18,18,7776,56,47,48 ECT,120,Heavy bulk distribution carton
+24x20x16,24,20,16,7680,56,47,48 ECT,120,Double-wall palletized freight box
+24x24x24,24,24,24,13824,100,84,48 ECT,120,Extra-large heavy industrial carton
